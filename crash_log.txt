@@ -1,0 +1,62 @@
+
+[2026-04-24 19:16:14.713962] CRASH
+Traceback (most recent call last):
+  File "D:\osproject\gui\main.py", line 114, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "D:\osproject\gui\main.py", line 78, in main
+    QCoreApplication.setAttribute(Qt.ApplicationAttribute.AA_UseHighDpiPixmaps)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'ApplicationAttribute' has no attribute 'AA_UseHighDpiPixmaps'
+
+
+[2026-04-24 19:18:07.345403] CRASH
+Traceback (most recent call last):
+  File "D:\osproject\gui\main_window.py", line 631, in _on_force_kill
+    def _on_force_kill(self) -> None: self._do_kill(force=True)
+                                      ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\osproject\gui\main_window.py", line 595, in _do_kill
+    sig = signal.SIGKILL if force else signal.SIGTERM
+          ^^^^^^^^^^^^^^
+AttributeError: module 'signal' has no attribute 'SIGKILL'. Did you mean: 'SIGILL'?
+
+
+[2026-04-24 19:22:57.693890] CRASH
+Traceback (most recent call last):
+  File "D:\osproject\gui\main_window.py", line 628, in _on_kill
+    def _on_kill(self)       -> None: self._do_kill(force=False)
+                                      ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\osproject\gui\main_window.py", line 605, in _do_kill
+    self._logger.log_kill(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        p.pid, p.name, sig,
+        ^^^^^^^^^^^^^^^^^^^
+        status.message
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\osproject\gui\logger.py", line 47, in log_kill
+    sig_name = "SIGKILL" if sig == signal.SIGKILL else "SIGTERM"
+                                   ^^^^^^^^^^^^^^
+AttributeError: module 'signal' has no attribute 'SIGKILL'. Did you mean: 'SIGILL'?
+
+
+[2026-04-24 19:27:00.322790] CRASH
+Traceback (most recent call last):
+  File "D:\osproject\gui\main_window.py", line 628, in _on_kill
+    def _on_kill(self)       -> None: self._do_kill(force=False)
+                                      ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\osproject\gui\main_window.py", line 605, in _do_kill
+    self._logger.log_kill(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        p.pid, p.name, sig,
+        ^^^^^^^^^^^^^^^^^^^
+        status.message
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\osproject\gui\logger.py", line 47, in log_kill
+    sig_name = "SIGKILL" if sig == signal.SIGKILL else "SIGTERM"
+                                   ^^^^^^^^^^^^^^
+AttributeError: module 'signal' has no attribute 'SIGKILL'. Did you mean: 'SIGILL'?
+

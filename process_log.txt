@@ -1,0 +1,13 @@
+# procman Action Log
+# Format: [TIMESTAMP] ACTION | PID | NAME | SIGNAL | RESULT
+# Created: 2026-04-24 19:16:53.688907
+
+[2026-04-24 19:16:58] START | procman GUI launched (admin=False)
+[2026-04-24 19:21:29] START | procman GUI launched (admin=False)
+[2026-04-24 19:29:24] START | procman GUI launched (admin=False)
+[2026-04-24 19:31:08] KILL | PID=20352  | NAME=chrome.exe                     | SIGNAL=SIGTERM  | RESULT=PID 20352: Terminated
+[2026-04-24 19:31:46] KILL | PID=13496  | NAME=chrome.exe                     | SIGNAL=SIGKILL  | RESULT=PID 13496: Terminated
+[2026-04-24 19:32:07] KILL | PID=13564  | NAME=chrome.exe                     | SIGNAL=SIGKILL  | RESULT=PID 13564: Terminated
+[2026-04-24 19:32:26] KILL | PID=13032  | NAME=chrome.exe                     | SIGNAL=SIGKILL  | RESULT=PID 13032: Terminated
+[2026-04-24 19:32:37] KILL | PID=27416  | NAME=chrome.exe                     | SIGNAL=SIGKILL  | RESULT=PID 27416: Terminated
+[2026-04-24 22:12:24] STOP | procman GUI closed
